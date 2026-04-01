@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/css/global.css">
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com"></script> 
+
+        <!-- Tailwind Config -->
+        <script>
+            tailwind.config = {
+            theme: {
+                extend: {
+                colors: {
+                    primary: '',
+                    secondary: '',
+                    neutralBg: '',
+                    neutralText: '',
+                    accent: '#000080',
+                    
+                },
+                fontFamily: {
+                    customFont: ['open sans', 'sans-serif'],
+                    
+                },
+                backgroundImage:{
+                    hero: "url('./assets/hero.png')",
+                    offer1 : "url('./assets/offer1.jpg')",
+                    offer2 : "url('./assets/offer2.jpg')",
+                    offer3 : "url('./assets/offer3.jpg')",
+                    offer4 : "url('./assets/offer4.jpg')",
+                },
+                borderRadius: {
+                    custom: '50px',
+                }
+            }
+            }
+            }
+        </script>
+
+        <title>ETELF | HOME</title>
+    </head>
+    <body class="font-customFont">
+        
+            <div id="navbar"></div>
+
+            <main class="min-h-screen">
+            <!-- Your page content goes here -->
+                <!--=============================================================================
+                                                    HERO
+                    ============================================================================= -->
+                    <section class="relative bg-hero bg-cover bg-center min-h-[70vh] md:min-h-screen flex items-center justify-center text-center">
+
+                        <div class="absolute inset-0 bg-black/50"></div>
+
+                        <div class="relative z-10 text-white max-w-2xl px-6">
+                            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                                Your Trusted Partner in Estate & Elder Law Planning
+                            </h1>
+
+                            <p class="mt-6 text-base md:text-lg">
+                                We help chart a course that protects your family today and preserves your legacy tomorrow.
+                            </p>
+
+                            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                                <a href="./login.html">
+                                <button class="bg-white text-accent px-6 py-3 rounded-full hover:scale-105 transition duration-300">
+                                    Get Started
+                                </button>
+                            </a>
+                                <a href="./upcomingevents.html">
+                                <button class="border border-white px-6 py-3 rounded-full hover:bg-white hover:text-accent transition duration-300">
+                                    Attend a Seminar
+                                </button>
+                                </a>
+                            </div>
+                        </div>
+
+                    </section>
+                <!--=============================================================================
+                                                    Attorney introduction
+                    ============================================================================= -->
+                    <section class="my-20">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto px-6">
+
+                            <div>
+                                <h2 class="text-accent text-3xl font-bold">
+                                    An Attorney Who Cares
+                                </h2>
+
+                                <p class="mt-6 text-gray-600 leading-relaxed">
+                                    Adipiscing nam neque hendrerit nec pellentesque diam a. Varius quisque odio mauris lectus consequat sed.
+                                    Pretium purus feugiat volutpat pellentesque. Potenti porta mauris nec vulputate.
+                                </p>
+
+                                <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                                    <a href="./upcomingevents.html">
+                                    <button class="bg-accent text-white px-6 py-3 rounded-full hover:scale-105 transition duration-300">
+                                        Get Started
+                                    </button>
+                                </a>
+                                    <a href="./upcomingevents.html">
+                                    <button class="border border-accent text-accent px-6 py-3 rounded-full hover:bg-accent hover:text-white transition duration-300">
+                                        Attend a Seminar
+                                    </button>
+                                </a>
+                                </div>
+                            </div>
+
+                            <div>
+                                <img src="./assets/attourney.png"
+                                    class="w-full max-w-md mx-auto"
+                                    alt="Estate Planning Attorney">
+                            </div>
+
+                        </div>
+                    </section>
+                 <!--=============================================================================
+                                                    what we offer
+                    ============================================================================= -->
+                <section class="my-20 text-center">
+
+                    <div class="max-w-2xl mx-auto px-6">
+                        <h4 class="text-sm tracking-widest border-b-2 border-accent w-fit mx-auto pb-1">
+                            WHAT WE OFFER
+                        </h4>
+
+                        <h2 class="text-4xl font-bold mt-6">
+                            Florida Elder Law & Estate Planning Attorneys focused on your needs
+                        </h2>
+
+                        <p class="mt-4 text-gray-600">
+                            We serve seniors and those who love them at any of our 5 convenient locations along the Treasure Coast.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 max-w-6xl mx-auto px-6 text-left">
+
+                        <!-- Card -->
+                        <div class="relative bg-offer1 bg-cover bg-[center-20%] bg-no-repeat 
+                        min-h-[280px] md:min-h-[340px] 
+                        rounded-custom shadow-xl overflow-hidden flex items-end p-6 shadow-lg">
+
+                            <div class="text-white">
+                                <h3 class="text-lg font-semibold">Estate Planning</h3>
+                                <p class="text-sm mt-2">
+                                    Wills, Trusts, Asset Protection and Tax Planning
+                                </p>
+                            </div>
+
+                        </div>
+                        <!-- Card -->
+                        <div class="relative bg-offer2 bg-cover bg-[center-60%] bg-no-repeat 
+                        min-h-[280px] md:min-h-[340px] 
+                        rounded-custom shadow-xl overflow-hidden flex items-end p-6 shadow-lg">
+
+                            <div class="text-white">
+                                <h3 class="text-lg font-semibold max-w-xl leading-loose">Probation and Estate Administration</h3>
+                                
+                            </div>
+
+                        </div>
+                        <!-- Card -->
+                        <div class="relative bg-offer3 bg-cover bg-[center-20%] bg-no-repeat 
+                        min-h-[280px] md:min-h-[340px] 
+                        rounded-custom shadow-xl overflow-hidden flex items-end p-6 shadow-lg">
+
+                            <div class="text-white">
+                                <h3 class="text-lg font-semibold max-w-xl leading-loose">Elder Abuse and Exploitation</h3>
+                            </div>
+
+                        </div>
+                        <!-- Card -->
+                        <div class="relative bg-offer4 bg-cover bg-[center-50%] bg-no-repeat 
+                        min-h-[280px] md:min-h-[340px] 
+                        rounded-custom shadow-xl overflow-hidden flex items-end p-6 shadow-lg">
+
+                            <div class="text-white">
+                                <h3 class="text-lg font-semibold max-w-xl leading-loose">Special Needs, Planning & Trust</h3>
+                            </div>
+
+                        </div>
+                        <!-- Duplicate structure for other cards -->
+
+                    </div>
+                    <a href="./aboutus.html"></a>
+                    <button class="border border-accent text-accent mt-6 px-6 py-3 rounded-full hover:bg-accent/90 hover:text-white transition duration-300">
+                                    See All Our Practice Areas
+                    </button>
+                </a>
+                </section>
+                <!--=============================================================================
+                                                    Peace in three steps
+                    ============================================================================= -->
+               <section class="my-20">
+
+                        <!-- Heading -->
+                        <div class="max-w-2xl mx-auto px-6 text-center">
+                            <h4 class="text-sm tracking-widest border-b-2 border-accent w-fit mx-auto pb-1">
+                                IT IS EASIER THAN YOU THINK
+                            </h4>
+
+                            <h2 class="text-4xl font-bold mt-6">
+                                Peace of mind for you, in 3 steps
+                            </h2>
+                        </div>
+
+                        <img src="./assets/steps.png" class="w-full max-w-4xl mx-auto mt-12"/>
+                        
+                        <!-- Button -->
+                         <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="./login.html">
+                                <button class="bg-accent text-white px-6 py-3 rounded-full hover:scale-105 transition duration-300">
+                                    Get Started
+                                </button>
+                            </a>
+                                <a href="./upcomingevents.html">
+                                <button class="border border-accent px-6 py-3 rounded-full hover:bg-accent/60 hover:text-white transition duration-300">
+                                    Attend a Seminar
+                                </button>
+                            </a>
+                        </div>
+
+                    </section>
+                </div>
+            </main>
+
+            <div id="footer"></div>
+
+
+        
+        <script src="./js/main.js"></script>
+    </body>
+    
+ </html> 
+
